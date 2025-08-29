@@ -3,11 +3,11 @@
 Frontend of the **SupplySight Dashboard** built with **React, TypeScript, Tailwind, Apollo Client, and Recharts**.
 This app consumes a **GraphQL backend** (Node.js Apollo Server).
 
-👉 Backend repo: [SupplySight Backend](https://github.com/your-username/supply-sight-backend)
+Backend repo: [SupplySight Backend](https://github.com/ashishkunthe/supply-sight-backend)
 
 ---
 
-## 🚀 Features
+Features
 
 - KPI Cards (Total Stock, Total Demand, Fill Rate)
 - Line Chart (Stock vs Demand trend using Recharts)
@@ -17,18 +17,14 @@ This app consumes a **GraphQL backend** (Node.js Apollo Server).
 - Update Demand & Transfer Stock mutations
 - Auto-refresh after mutations
 
----
-
-## 🛠️ Tech Stack
+Tech Stack
 
 - React + TypeScript
 - Tailwind CSS
 - Apollo Client (GraphQL queries & mutations)
 - Recharts (line chart visualization)
 
----
-
-## 📂 Project Structure
+Project Structure
 
 ```
 frontend/
@@ -49,24 +45,22 @@ frontend/
 └── package.json
 ```
 
----
+Setup & Run (Frontend)
 
-## ⚡ Setup & Run (Frontend)
-
-### 1. Clone Repo
+1. Clone Repo
 
 ```bash
 git clone https://github.com/your-username/supply-sight-frontend.git
 cd supply-sight-frontend
 ```
 
-### 2. Install Dependencies
+2. Install Dependencies
 
 ```bash
 npm install
 ```
 
-### 3. Configure GraphQL Endpoint
+3. Configure GraphQL Endpoint
 
 Update `src/apolloClient.ts` if your backend URL is different:
 
@@ -79,7 +73,7 @@ const client = new ApolloClient({
 });
 ```
 
-### 4. Start Frontend
+4.  Start Frontend
 
 ```bash
 npm run dev
@@ -93,7 +87,7 @@ npm run dev
 
 ---
 
-## 🧪 Testing the App
+Testing the App
 
 - Switch date ranges (7d / 14d / 30d) → KPI cards & chart update.
 - Use search box, warehouse dropdown, or status filter → table updates live.
@@ -101,9 +95,7 @@ npm run dev
 - Pagination: 10 products per page.
 - Clicking a row opens drawer → update demand or transfer stock → data refreshes automatically.
 
----
-
-## 📝 Notes
+Notes
 
 See [`NOTES.md`](./NOTES.md) for:
 
@@ -113,4 +105,4 @@ See [`NOTES.md`](./NOTES.md) for:
 
 ---
 
-👉 Don’t forget to set up the backend first from here:
+Don’t forget to set up the backend first from here: https://github.com/ashishkunthe/supply-sight-backend
